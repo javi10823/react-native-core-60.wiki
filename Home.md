@@ -11,4 +11,17 @@ https://jsfiddle.net/teddyrised/g02s07n4/embedded/result/ -> transformar hex de 
 
 - no usar map de elementos dentro de un scrollview -> usar flatlist
 - dentro de cada reducer dejar el ultimo elemento como `case ERASE_ALL_DATA_IN_STORE: return initialState;` esto se llama cuando el user se desloguea y se limpia el state de la app
-- StyledComponents must be start with "_", example <_Container/> 
+- cuando se importan componentes para ser estilizados por styled components importar en minúscula
+
+```
+import styled from 'styled-components';
+import icon from 'react-native-vector-icons/MaterialIcons';
+
+export const Icon = styled(icon)(
+  (props: Object): Object => ({
+    color: props.color || Colors.global.black,
+    fontSize: props.size || normalize(25),
+    ...props.style,
+  }),
+);
+```
