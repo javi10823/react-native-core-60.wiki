@@ -33,3 +33,10 @@ cont response = await function(xxxx)
 
 cont pepe = response.campo ? hacerAlgo(response.campo) : hacerAlgoCoherenteSiElCampoEsNullOrUndefined()
 ```
+
+- agregar index para exportar los files de una folder tanto en components como en images
+
+```
+export { default as Spacing } from './spacing';
+export { default as Typography } from './typography';
+```
