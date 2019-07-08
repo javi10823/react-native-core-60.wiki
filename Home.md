@@ -25,3 +25,11 @@ export const Icon = styled(icon)(
   }),
 );
 ```
+
+- cuando se hace fetch hacerlo "a la defensiva"
+
+```
+cont response = await function(xxxx)
+
+cont pepe = response.campo ? hacerAlgo(response.campo) : hacerAlgoCoherenteSiElCampoEsNullOrUndefined()
+```
