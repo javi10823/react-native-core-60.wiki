@@ -40,3 +40,5 @@ cont pepe = response.campo ? hacerAlgo(response.campo) : hacerAlgoCoherenteSiElC
 export { default as Spacing } from './spacing';
 export { default as Typography } from './typography';
 ```
+
+- test shadow online https://ethercreative.github.io/react-native-shadow-generator/
